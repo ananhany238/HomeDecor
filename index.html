@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gleam & Gild | Luxury Mirrors & Antiques</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+   <nav class="navbar navbar-expand-lg shadow-sm">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Gleam & Gild</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link active" href="index.html">Home</a>
+        </li>
+        
+        <!-- Fixed dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="collectionsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Collections
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="collectionsDropdown">
+            <li><a class="dropdown-item" href="#">Luxury Mirrors</a></li>
+            <li><a class="dropdown-item" href="#">Antique Furniture</a></li>
+            <li><a class="dropdown-item" href="#">Home Decor</a></li>
+            <li><a class="dropdown-item" href="#">Lighting</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">About</a>
+        </li>
+      </ul>
+                <div class="d-flex align-items-center">
+                    <div class="search-container me-3">
+                        <input type="text" class="form-control" placeholder="Search by Product Name">
+                        <i class="fas fa-search search-icon"></i>
+                    </div>
+                    <div class="position-relative me-3">
+                        <a href="#" class="text-dark" id="cart-toggle">
+                            <i class="fas fa-shopping-cart fa-lg"></i>
+                            <span class="cart-badge">0</span>
+                        </a>
+                    </div>
+                    <div class="user-section d-flex align-items-center" id="user-section">
+    <div id="guest-links">
+        <a href="login.html" class="btn btn-outline-dark me-2">Login</a>
+        <a href="register.html" class="btn btn-gold">Sign Up</a>
+    </div>
+
+    <!-- When logged in -->
+    <div id="user-info" class="d-none align-items-center">
+        <span id="username-display" class="me-3 fw-semibold"></span>
+        <button id="logout" class="btn btn-danger btn-sm">Logout</button>
+    </div>
+</div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-4">Timeless Elegance for Your Home</h1>
+            <p class="lead mb-4">Discover our curated collection of luxury mirrors and antique home decor</p>
+            <a href="#products" class="btn btn-gold btn-lg">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Timer Section -->
+    <section class="timer-section">
+        <div class="container">
+            <p class="mb-2">SPECIAL OFFER ENDS IN</p>
+            <div class="timer" id="countdown-timer">00:00:00</div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="py-5" id="products">
+        <div class="container">
+            <h2 class="section-title">Our Collection</h2>
+            
+            <!-- Category Filters -->
+            <div class="category-filter text-center">
+                <button class="category-btn active" data-filter="all">All</button>
+                <button class="category-btn" data-filter="mirrors">Mirrors</button>
+                <button class="category-btn" data-filter="antiques">Antiques</button>
+                <button class="category-btn" data-filter="decor">Home Decor</button>
+            </div>
+            
+            <!-- Search -->
+            <div class="search-container">
+                <input type="text" class="form-control" id="product-search" placeholder="Search by Product Name">
+                <i class="fas fa-search search-icon"></i>
+            </div>
+            
+            <!-- Products Grid -->
+            <div class="row" id="products-grid">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h4 class="mb-4">Gleam & Gild</h4>
+                    <p>Bringing timeless elegance and luxury to homes worldwide with our curated collection of mirrors and antiques.</p>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h5 class="mb-4">Shop</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white-50">All Products</a></li>
+                        <li><a href="#" class="text-white-50">Mirrors</a></li>
+                        <li><a href="#" class="text-white-50">Antiques</a></li>
+                        <li><a href="#" class="text-white-50">New Arrivals</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h5 class="mb-4">Company</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white-50">About Us</a></li>
+                        <li><a href="#" class="text-white-50">Contact</a></li>
+                        <li><a href="#" class="text-white-50">Careers</a></li>
+                        <li><a href="#" class="text-white-50">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-4">Newsletter</h5>
+                    <p class="text-white-50">Subscribe to receive updates on new collections and exclusive offers.</p>
+                    <div class="input-group">
+                        <input type="email" class="form-control" placeholder="Your email">
+                        <button class="btn footer-btn" type="button">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2025 Gleam & Gild. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h4>Your Cart</h4>
+            <button class="btn-close" id="close-cart"></button>
+        </div>
+        
+        <div id="cart-items">
+        </div>
+        
+        <div class="mt-4 pt-4 border-top">
+            <div class="d-flex justify-content-between mb-3">
+                <span>Subtotal</span>
+                <span id="cart-subtotal">$0.00</span>
+            </div>
+            <div class="d-flex justify-content-between mb-3">
+                <span>Shipping</span>
+                <span>Free</span>
+            </div>
+            <div class="d-flex justify-content-between mb-4 fw-bold">
+                <span>Total</span>
+                <span id="cart-total">$0.00</span>
+            </div>
+            <button class="btn btn-gold w-100">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Bootstrap & jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="js/timer.js"></script>
+<script src="js/main.js"></script>
+<script src="js/cart.js"></script>
+</body>
+</html>
