@@ -44,7 +44,7 @@ const products = [
     { id: 4, name: "Marble Clock", price: 180, category: "antiques", img: "images/Picsart_22-03-18_16-18-29-367.webp" },
     { id: 5, name: "Crystal Chandelier", price: 600, category: "decor", img: "images/slim-candle-gold-plated-chandelier-1-900x901.webp" },
     { id: 6, name: "Brass Candle Holder", price: 90, category: "decor", img: "images/contemporary-5-arm-candle-style-glass-wall-light-1-900x900.webp" },
-    { id: 7, name: "Beside Table Lamp", price: 190, category: "decor", img: "images/IMG_4814.JPG" },
+    { id: 7, name: "Beside Table Lamp", price: 190, category: "decor", img: "images/IMG_4814.jpg" },
     { id: 8, name: "Antique Vase", price: 120, category: "antiques", img: "images/61KhyMzhajL._AC_SX679_.jpg" },
     { id: 9, name: "Antique writing desk", price: 220, category: "decor", img: "images/M-5649-Antique-Victorian-Oak-Writing-Desk-Penderyn-Antiques-1.jpg" }
 ];
